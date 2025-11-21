@@ -28,8 +28,6 @@ public static void main(String[] args) {
 		WebDriver d = new ChromeDriver();
 		d.get("https://demoapps.qspiders.com/ui/captcha?sublist=0");
 		d.findElement(By.xpath("//div[@class='recaptcha-checkbox-border']")).click();
-		Actions a = new Actions(d);
-		
-				
+		Actions a = new Actions(d);				
 	}
 }
